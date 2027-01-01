@@ -1,10 +1,10 @@
 # High-Frequency Identification of Monetary Policy and Information Shocks Across Implied Equity Durations
 
-**Yigao Jiang and Travis J. Kimball — April 2026**
+**Personal code and analysis portfolio — Yigao Jiang (April 2026)**
 
-We study how equity prices respond to pure monetary-policy surprises and central-bank information shocks across firms with different implied cash-flow durations. We combine high-frequency FOMC shock identification with accounting-based equity duration and post-announcement cumulative abnormal returns.
+This course project studies how equity prices respond to pure monetary-policy surprises and central-bank information shocks across firms with different implied cash-flow durations. The analysis combines high-frequency FOMC shock identification with accounting-based equity duration and post-announcement cumulative abnormal returns.
 
-Our results show a stronger duration gradient for the information shock than for the pure monetary-policy shock. The available panel contains 965,551 firm-event observations, 13,890 firms, and 193 events.
+The results show a stronger duration gradient for the information shock than for the pure monetary-policy shock. The available panel contains 965,551 firm-event observations, 13,890 firms, and 193 events.
 
 ## Methods and source files
 
@@ -36,3 +36,5 @@ The scripts' configuration sections define data sources, dates, parameters, mode
 Input filenames identify separate analysis configurations. For example, the duration estimator writes `monthly_implied_duration_years.csv`, while the panel's configured input is `Implied_Duration_g=0.6.csv`. The shock decomposition writes `jk_shocks_ff3_sp500.csv`; the event and panel scripts have independently configured shock filenames. Set these paths consistently for the intended run and record the duration assumptions used.
 
 The FOMC shocks use a narrow intraday identification window, whereas the equity CARs use daily data over a post-event window. Concurrent macroeconomic news can therefore affect the return estimates. WRDS collection requires Compustat and CRSP access; raw firm-level data are not included.
+
+*Original course project (April 2026): Yigao Jiang and Travis J. Kimball.*
