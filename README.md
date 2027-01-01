@@ -1,10 +1,10 @@
 # Research in Financial Economics
 
-I maintain code and empirical results for two coauthored studies of monetary-policy transmission and financial bubbles.
+This portfolio contains code and empirical results from research projects on monetary-policy transmission and financial bubbles.
 
-| Research project | Authors | Contents |
+| Research project | Attribution | Contents |
 | --- | --- | --- |
-| [High-Frequency Identification of Monetary Policy and Information Shocks Across Implied Equity Durations](equity-duration-and-monetary-policy-shocks/) | Yigao Jiang and Travis J. Kimball | Shock identification, equity-duration estimation, event returns, and panel regressions |
+| [High-Frequency Identification of Monetary Policy and Information Shocks Across Implied Equity Durations](equity-duration-and-monetary-policy-shocks/) | Yigao Jiang (personal code and analysis; see project notes) | Shock identification, equity-duration estimation, event returns, and panel regressions |
 | [Identifying Financial Bubbles Across Heterogeneous Asset Markets: Evidence from Cryptocurrencies, ETFs, and Exchange Rates](financial-bubbles-across-asset-markets/) | Yigao Jiang and Matthew Lam | GSADF/BSADF tests, Monte Carlo calibration, GARCH volatility, duration and intensity regressions, and logit prediction experiments |
 
 Each project includes a method guide and empirical result tables. The bubble study also includes representative identification figures, chronological-holdout metrics, and all 50 random-market-holdout runs.
